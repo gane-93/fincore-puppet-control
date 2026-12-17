@@ -1,0 +1,15 @@
+<%-|
+  String $banner,
+  String $env,
+  String $fqdn,
+  String $ip,
+  Integer $cpu_count,
+  String $os_family,
+|-%>
+============================================================
+<%= $banner %>
+Host        : <%= $fqdn %> (<%= $ip %>)
+Environment : <%= $env %>
+OS Family   : <%= $os_family %>
+CPUs        : <%= $cpu_count %>
+============================================================

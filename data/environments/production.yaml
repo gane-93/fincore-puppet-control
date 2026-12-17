@@ -1,0 +1,8 @@
+---
+profile::base::ntp_servers:
+  - time.fincore.internal
+profile::base::admin_users:
+  secops:
+    shell: /bin/bash
+    groups:
+      - wheel

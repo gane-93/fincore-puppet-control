@@ -1,0 +1,11 @@
+<%-|
+  String[1] $server_name,
+  Integer[1024, 65535] $port,
+  String[1] $docroot,
+  String[1] $runtime,
+|-%>
+<VirtualHost *:<%= $port %>>
+    ServerName <%= $server_name %>
+    DocumentRoot <%= $docroot %>
+    # Runtime: <%= $runtime %>
+</VirtualHost>

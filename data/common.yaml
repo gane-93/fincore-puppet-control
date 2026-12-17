@@ -1,0 +1,25 @@
+---
+lookup_options:
+  profile::base::ntp_servers:
+    merge:
+      strategy: unique
+  profile::base::admin_users:
+    merge:
+      strategy: deep
+  profile::base::ssh_port:
+    merge:
+      strategy: first
+profile::base::ntp_servers:
+  - 0.pool.ntp.org
+  - 1.pool.ntp.org
+profile::base::admin_users:
+  deploy:
+    shell: /bin/bash
+    groups:
+      - wheel
+profile::base::ssh_port: 22
+profile::base::motd_banner: "FinCore Systems - Managed Infrastructure"
+profile::webserver::vhosts:
+  fincore:
+    port: 80
+    runtime: python3

@@ -1,0 +1,14 @@
+---
+profile::database::db_name: fincore_prod
+profile::database::db_user: fincore_app
+profile::database::db_password: |
+  ENC[PKCS7,MIIBiQYJKoZIhvcNAQcDoIIBejCCAXYCAQAxggEhMIIBHQIBAD
+  AFMAACAQAwDQYJKoZIhvcNAQEBBQAEggEAbRsc/N/6kKyy/q6eXeRVBnRKrb
+  Ek3tuyBL/t4ALy46oPyvODuvZRuWP/uE7SG+ChoNc6HSIYU4HBoROC9ysLWJ
+  IMJU2P0JSDLsxWTiXoQC3LtHTD/PiAjx8Hx2mN9n/oDLNzPnUyCEkbhqlcOu
+  PXCOz8gJCuUcady3Cp2sbd0cNFL80SnCNUVNC1fGxRPMgDT0EYWi/pc9Uvz5
+  J5il7NfgLI6QExt/wAOqAmo4zYObZeNH0luIqofj2kVWVR71IzxieZFoDWMJ
+  4w/dg2XVxnE/DTOjFfc7xhBO6COW5Kvsycy0FpT+3t9dSN3BlG4PSVgfOgtD
+  77Qt6YMxb1py7GXjBMBgkqhkiG9w0BBwEwHQYJYIZIAWUDBAEqBBAC6UHZtp
+  sViaRupdV/oh3ZgCArO+hwzEDxOM/qnkHYU80Q5M9vkImbUGB/lSMuI107Gw
+  ==]

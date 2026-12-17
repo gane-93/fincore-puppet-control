@@ -1,0 +1,3 @@
+---
+profile::base::ntp_servers:
+  - time.fincore.internal

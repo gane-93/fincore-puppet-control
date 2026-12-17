@@ -1,0 +1,20 @@
+---
+version: 5
+defaults:
+  datadir: data
+  data_hash: yaml_data
+hierarchy:
+  - name: "Node specific data"
+    path: "nodes/%{trusted.certname}.yaml"
+  - name: "Environment data"
+    path: "environments/%{facts.environment}.yaml"
+  - name: "OS family data"
+    path: "os/%{facts.os.family}.yaml"
+  - name: "Common data"
+    path: "common.yaml"
+  - name: "Encrypted secrets"
+    path: "common.yaml"
+    lookup_key: eyaml_lookup_key
+    options:
+      pkcs7_private_key: /etc/puppetlabs/puppet/keys/eyaml/private_key.pkcs7.pem
+      pkcs7_public_key:  /etc/puppetlabs/puppet/keys/eyaml/public_key.pkcs7.pem
